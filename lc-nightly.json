@@ -6,9 +6,9 @@
     {
       "name": "LiveContainer",
       "bundleIdentifier": "com.kdt.livecontainer",
-      "developerName": "",
-      "subtitle": "",
-      "localizedDescription": "",
+      "developerName": "LiveContainer Team",
+      "subtitle": "iOS App Sandbox Container",
+      "localizedDescription": "Run iOS apps inside another app.",
       "versions": [
         {
           "version": "nightly",
