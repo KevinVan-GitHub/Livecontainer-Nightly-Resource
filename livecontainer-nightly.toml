@@ -1,0 +1,16 @@
+[github]
+repo = "LiveContainer/LiveContainer"
+
+[source]
+name = "LiveContainer Nightly"
+description = "LiveContainer 每日构建，独立版，不含 SideStore"
+
+[app]
+name = "LiveContainer"
+bundle_identifier = "com.kdt.livecontainer"
+min_os_version = "15.0"
+
+[versions]
+strip_v_prefix = true
+include_prereleases = true
+asset_pattern = "^LiveContainer\\.ipa$"
