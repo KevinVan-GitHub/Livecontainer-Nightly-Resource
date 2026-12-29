@@ -1,0 +1,34 @@
+name: Build LiveContainer Nightly Source
+on:
+  schedule:
+    - cron: "0 22 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Setup Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+
+      - name: Install altgen
+        run: pip install altgen
+
+      - name: Generate source
+        run: altgen -c livecontainer-nightly.toml -o lc-nightly.json --token ${{ secrets.GH_TOKEN }}
+
+      - name: Commit & Push
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add lc-nightly.json
+          git commit -m "auto update" || echo "no change"
+          git push
