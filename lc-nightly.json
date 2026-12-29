@@ -1,0 +1,35 @@
+{
+  "name": "LiveContainer Nightly",
+  "subtitle": "",
+  "description": "LiveContainer 每日构建，独立版，不含 SideStore",
+  "apps": [
+    {
+      "name": "LiveContainer",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "developerName": "",
+      "subtitle": "",
+      "localizedDescription": "",
+      "versions": [
+        {
+          "version": "nightly",
+          "date": "2026-12-27T13:27:15Z",
+          "localizedDescription": "**Commit:** [527ea7ec64b4a2ac9de4016cc7d20969a32e81f1](https://github.com/LiveContainer/LiveContainer/commit/527ea7ec64b4a2ac9de4016cc7d20969a32e81f1)\n**Message:** allow add-on to set badge for a tab\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/52115113882/attempts/1).",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
+          "size": 3088770,
+          "minOSVersion": "15.0"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "appID": "com.kdt.livecontainer",
+      "title": "LiveContainer nightly - 27 Dec 2026",
+      "identifier": "LiveContainer-release-nightly",
+      "caption": "LiveContainer nightly is available.",
+      "date": "2026-12-27T13:27:15Z",
+      "notify": true,
+      "url": "https://github.com/LiveContainer/LiveContainer/releases/tag/nightly"
+    }
+  ]
+}
