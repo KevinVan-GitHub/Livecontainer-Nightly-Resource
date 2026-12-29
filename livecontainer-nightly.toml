@@ -10,7 +10,7 @@ name = "LiveContainer"
 bundle_identifier = "com.kdt.livecontainer"
 developer_name = "LiveContainer Team"
 subtitle = "iOS App Sandbox Container"
-localized_description = "Run iOS apps inside another app."
+description = "Run iOS apps inside another app."
 min_os_version = "15.0"
 
 [versions]
